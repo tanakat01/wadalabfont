@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="東京大学和田研究室漢字分科会の和田研フォントキットと、PostScript・BDF 形式の和田研フォントの配布ページ。">
+  <title>和田研フォントキット・和田研フォント</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap" aria-label="ページ内メニュー">
+      <a href="#kit">フォントキット</a>
+      <a href="#fonts">フォント</a>
+      <a href="data.html">データ構造</a>
+      <a href="https://github.com/tanakat01/wadalabfont">GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>和田研フォント</h1>
+      <p>偏や旁などの部品を組み合わせ、その骨格に書体ごとの肉付けをして漢字を生成するフォントです。東京大学和田研究室漢字分科会が1990年から1992年にかけて開発しました。</p>
+    </div>
+
+    <section id="kit">
+      <h2>和田研フォントキット</h2>
+      <p>UtiLisp のソース、部品のスケルトンデータ、漢字の組み合わせデータ、フォントの変換ツールを収録しています。</p>
+      <p><a class="download" href="wadalab-fontkit.tar.gz" download>フォントキットをダウンロード <span>tar.gz</span></a></p>
+      <ul class="links">
+        <li><a href="https://github.com/tanakat01/wadalabfont/tree/main/kit">ソースと使い方</a></li>
+        <li><a href="data.html">データ構造</a></li>
+        <li><a href="https://github.com/tanakat01/utilispc">UtiLisp/C</a></li>
+      </ul>
+    </section>
+
+    <section id="fonts">
+      <h2>フォントのダウンロード</h2>
+      <p>旧配布版のファイルです。PostScript アーカイブは区ごとのアウトラインを収録しています。Type 1 PFA への変換には <a href="https://github.com/tanakat01/wadalabfont/tree/main/tools">同梱の変換ツール</a>を使えます。</p>
+
+      <h3>PostScript アウトライン</h3>
+      <dl class="files">
+        <div><dt>中明朝</dt><dd>JIS X 0208</dd><dd><a href="fonts/wadalab-mincho-0-12.8.tar.gz" download>wadalab-mincho-0-12.8.tar.gz</a></dd></div>
+        <div><dt>細明朝</dt><dd>JIS X 0208</dd><dd><a href="fonts/wadalab-mincho-0-8.4.tar.gz" download>wadalab-mincho-0-8.4.tar.gz</a></dd></div>
+        <div><dt>中角ゴシック</dt><dd>JIS X 0208</dd><dd><a href="fonts/wadalab-gothic-0-13.5.tar.gz" download>wadalab-gothic-0-13.5.tar.gz</a></dd></div>
+        <div><dt>細丸ゴシック</dt><dd>JIS X 0208</dd><dd><a href="fonts/wadalab-maru-0-8.4.tar.gz" download>wadalab-maru-0-8.4.tar.gz</a></dd></div>
+        <div><dt>細明朝</dt><dd>JIS X 0212（補助漢字）</dd><dd><a href="fonts/wadalab-mincho-1-8.tar.gz" download>wadalab-mincho-1-8.tar.gz</a></dd></div>
+        <div><dt>細丸ゴシック</dt><dd>JIS X 0212（補助漢字）</dd><dd><a href="fonts/wadalab-maru-1-8.tar.gz" download>wadalab-maru-1-8.tar.gz</a></dd></div>
+        <div><dt>非漢字の補完</dt><dd>JIS X 0208</dd><dd><a href="fonts/wadalab-sym.7.tar.gz" download>wadalab-sym.7.tar.gz</a></dd></div>
+      </dl>
+
+      <h3>BDF ビットマップ</h3>
+      <dl class="files">
+        <div><dt>細明朝</dt><dd>補助漢字・16ドット</dd><dd><a href="fonts/bdf/min-1-16.bdf.gz" download>min-1-16.bdf.gz</a></dd></div>
+        <div><dt>細明朝</dt><dd>補助漢字・24ドット</dd><dd><a href="fonts/bdf/min-1-24.bdf.gz" download>min-1-24.bdf.gz</a></dd></div>
+      </dl>
+
+      <ul class="links">
+        <li><a href="fonts/README.ja.txt">旧 README（日本語）</a></li>
+        <li><a href="fonts/README.en.txt" lang="en">Original README (English)</a></li>
+        <li><a href="SHA256SUMS.txt">SHA-256 チェックサム</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>制作・東京大学和田研究室漢字分科会</p>
+    <ul class="links">
+      <li><a href="https://github.com/tanakat01/wadalabfont/blob/main/LICENSE.md">配布条件と出典</a></li>
+      <li><a href="https://www.tanaka.ecc.u-tokyo.ac.jp/ktanaka/Font/">旧配布ページ</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

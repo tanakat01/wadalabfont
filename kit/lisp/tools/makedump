@@ -1,0 +1,16 @@
+#!/bin/sh 
+#set -x 
+
+utilisp -h 6000 << EOF
+(progn
+  (cond ((null (exfile "../skelton-edit.l"))
+	 (cond ((null (gc))
+		(dumpfile "../skelton-edit.dump")
+		(princ "all done"))
+	       (t (princ "gc error")))))
+  (terpri)
+  (quit))
+(quit)
+EOF
+rm ./COMPFILE
+echo all done

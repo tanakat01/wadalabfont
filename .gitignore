@@ -1,0 +1,7 @@
+/Font/
+/wadalabfont/
+/_site/
+
+*.class
+*.dump
+*.o

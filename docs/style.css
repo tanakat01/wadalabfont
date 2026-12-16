@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  --paper: #faf8f2;
+  --ink: #22271f;
+  --muted: #525849;
+  --rule: #d4d5c8;
+  --accent: #29513a;
+  font-family: system-ui, "Noto Sans JP", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.75;
+}
+
+body { margin: 0; }
+
+.wrap {
+  width: min(54rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.top { border-block-end: 1px solid var(--rule); }
+
+nav, .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.4rem;
+}
+
+nav { padding-block: .85rem; }
+
+a {
+  color: var(--accent);
+  text-underline-offset: .22em;
+}
+
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.intro { padding-block: clamp(2.8rem, 8vw, 5.5rem) 2rem; }
+
+h1, h2 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  line-height: 1.25;
+}
+
+h1 { font-size: clamp(2.35rem, 7.5vw, 5.25rem); margin: 0 0 1.1rem; }
+h2 { font-size: clamp(1.55rem, 4vw, 2.25rem); margin: 0 0 .85rem; }
+h3 { margin-block: 1.8rem .55rem; font-size: 1.08rem; }
+
+main p { max-width: 42rem; }
+section { border-block-start: 1px solid var(--rule); padding-block: 2rem; }
+
+.download {
+  display: inline-block;
+  padding: .65rem 1rem;
+  background: var(--accent);
+  border-radius: .25rem;
+  color: white;
+  font-weight: 650;
+}
+
+.download span { margin-inline-start: .25rem; font-size: .85em; }
+
+.links { list-style: none; padding: 0; }
+
+.files { margin: 0; }
+
+.files > div {
+  display: grid;
+  grid-template-columns: 8rem minmax(10rem, 1fr) minmax(0, 1.6fr);
+  gap: .25rem 1rem;
+  border-block-start: 1px solid var(--rule);
+  padding-block: .65rem;
+}
+
+dt { font-weight: 650; }
+dd { margin-inline-start: 0; }
+dd + dt { margin-block-start: 1rem; }
+
+.files dd { color: var(--muted); }
+.files a { overflow-wrap: anywhere; }
+
+pre {
+  overflow-x: auto;
+  padding: .85rem 1rem;
+  background: #eeeee4;
+}
+
+footer {
+  border-block-start: 1px solid var(--rule);
+  padding-block: 1rem 2rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+@media (max-width: 40rem) {
+  .files > div { grid-template-columns: 1fr 1fr; }
+  .files dd:last-child { grid-column: 1 / -1; }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>データ構造 | 和田研フォント</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap" aria-label="配布サイト">
+      <a href="./">和田研フォント</a>
+      <a href="./#kit">フォントキット</a>
+      <a href="https://github.com/tanakat01/wadalabfont">GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>データ構造</h1>
+      <p>旧 Wiki の「データ構造」に基づく、UtiLisp のスケルトンデータと組み合わせデータの概要です。</p>
+    </div>
+    <section>
+      <h2>スケルトンデータ</h2>
+      <p><a href="https://github.com/tanakat01/wadalabfont/tree/main/kit/primdata"><code>kit/primdata/</code></a> に部品の骨格を収録しています。既定の定義は <code>(setq symbol 'skeleton)</code>、書体固有の定義は <code>(defprimitive fonttype symbol 'skeleton)</code> です。</p>
+      <pre><code>skeleton = (points elements . skeleton-attributes)
+point = (x y . point-attributes)
+element = (element-type element-points . element-attributes)</code></pre>
+      <p>座標は左上が (0, 0)、右下が (400, 400) です。エレメントの制御点は <code>points</code> 内の位置を 0 始まりで指定します。</p>
+      <dl>
+        <dt>点の属性</dt><dd><code>link-ok</code> は、他のエレメントへの接続に使える点をスケルトンエディタに示します。</dd>
+        <dt>エレメントの属性</dt><dd><code>link</code> は途中に接続する点、<code>hirawidth</code> は <code>hira-long</code> の制御点付近での線幅、<code>curve</code> は <code>outline</code> の滑らかに接続する点を表します。</dd>
+        <dt>スケルトンの属性</dt><dd><code>tateheight</code> と <code>yokowidth</code> は組み合わせ時の高さと幅、<code>center</code> は縦に組み合わせる際の中心位置です。<code>kamae</code> と <code>kamae2</code> は内側に部品を置く位置の目安です。</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>組み合わせデータ</h2>
+      <p><a href="https://github.com/tanakat01/wadalabfont/tree/main/kit/jointdata"><code>kit/jointdata/</code></a> に部品の組み合わせを収録しています。既定の定義は <code>(setq symbol 'joint)</code>、書体固有の定義は <code>(defjoint fonttype symbol 'joint)</code> です。</p>
+      <p>定義は組み合わせの種類と部品のリスト <code>(joint-type . joints)</code> で表します。種類は <code>tate</code>、<code>yoko</code>、<code>kamae</code>、<code>kamae2</code>、<code>nyou</code>、<code>tare</code> です。</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p><a href="./">配布ページに戻る</a></p>
+  </footer>
+</body>
+</html>
